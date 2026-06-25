@@ -8,5 +8,4 @@ build/
 dist/
 *.spec
 HideTBH.exe
-release/*.zip
 EXECUTAVEL.md
