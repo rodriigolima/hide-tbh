@@ -20,12 +20,10 @@ Mini aplicacao em Python para esconder e mostrar a janela do `TaskBarHero` usand
 
 ## Como executar
 
-```powershell
-git clone <URL_DO_REPO>
-cd hide-tbh
-pip install -r requirements.txt
-python hide-tbh.py
-```
+Baixe a versao portatil mais recente:
+
+- [Download do HideTBH-portable.zip](release/HideTBH-portable.zip)
+
 
 ## Estrutura de pastas
 
@@ -42,12 +40,6 @@ hide-tbh/
 |- EXECUTAVEL.md
 |- logs/
 ```
-
-## Download
-
-Baixe a versao portatil mais recente:
-
-- [Download do HideTBH-portable.zip](release/HideTBH-portable.zip)
 
 ## Log
 
