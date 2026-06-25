@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+.venv/
+venv/
+log_hideTBH.tml
+logs/
+build/
+dist/
+*.spec
+HideTBH.exe
+release/*.zip
+EXECUTAVEL.md
